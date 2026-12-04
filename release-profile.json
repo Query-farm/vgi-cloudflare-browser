@@ -1,8 +1,7 @@
 {
   "service": "browser",
-  "candidate_repository": "Query-farm/vgi-cloudflare-browser",
+  "repository": "Query-farm/vgi-cloudflare-browser",
   "bin": "vgi-cloudflare-browser-worker",
   "entry": "src/entries/browser.ts",
-  "version": "0.1.0",
-  "published": false
+  "version": "0.1.0"
 }
